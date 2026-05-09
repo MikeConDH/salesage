@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --surface: #111113;
+  --surface-2: #18181b;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --muted: #71717a;
+  --muted-foreground: #a1a1aa;
+
+  /* Sponsor palette */
+  --tavily: #2563eb;
+  --tavily-glow: rgba(37, 99, 235, 0.35);
+  --qdrant: #dc2626;
+  --qdrant-glow: rgba(220, 38, 38, 0.35);
+  --vultr: #4f46e5;
+  --vultr-glow: rgba(79, 70, 229, 0.35);
+  --codex: #10b981;
+  --codex-glow: rgba(16, 185, 129, 0.35);
+
+  /* State accents */
+  --accent: #fafafa;
+  --warn: #f59e0b;
+  --danger: #ef4444;
+  --good: #22c55e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-tavily: var(--tavily);
+  --color-qdrant: var(--qdrant);
+  --color-vultr: var(--vultr);
+  --color-codex: var(--codex);
+  --color-warn: var(--warn);
+  --color-danger: var(--danger);
+  --color-good: var(--good);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html, body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-feature-settings: "cv11", "ss01";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Ambient glow used on agent cards in `thinking` state */
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 var(--accent-glow, rgba(255,255,255,0.18)); }
+  50%      { box-shadow: 0 0 24px 2px var(--accent-glow, rgba(255,255,255,0.18)); }
+}
+.fs-pulse-tavily   { --accent-glow: var(--tavily-glow); animation: pulse-glow 1.6s ease-in-out infinite; }
+.fs-pulse-qdrant   { --accent-glow: var(--qdrant-glow); animation: pulse-glow 1.6s ease-in-out infinite; }
+.fs-pulse-vultr    { --accent-glow: var(--vultr-glow);  animation: pulse-glow 1.6s ease-in-out infinite; }
+.fs-pulse-codex    { --accent-glow: var(--codex-glow);  animation: pulse-glow 1.6s ease-in-out infinite; }

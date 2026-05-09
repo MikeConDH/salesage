@@ -1,0 +1,37 @@
+[
+  {
+    "id": "steelcrest-hamtramck",
+    "case": "hesitant_close",
+    "company": "Steelcrest Driveline",
+    "headline": "RFQ for Q3 line modernization · 5 specific asks · June 30 vendor cutoff",
+    "recommended_treatment": "DEEP — full claw run"
+  },
+  {
+    "id": "berks-valley-usd",
+    "case": "cold_inbound",
+    "company": "Berks Valley School District",
+    "headline": "First-touch demo request · CF dashboard for Maintenance + Tech staff",
+    "recommended_treatment": "Send capability one-pager, schedule 15-min discovery, no rep time yet"
+  },
+  {
+    "id": "halmark-tractor",
+    "case": "existing_renewal",
+    "company": "Halmark Tractor Works",
+    "headline": "Champion promoted to VP Eng · FY27 budget planning · CF-EDGE-X1 interest",
+    "recommended_treatment": "Send expansion deck, schedule in-person catch-up, prep CF-EDGE-X1 numbers"
+  },
+  {
+    "id": "andatech-brasil",
+    "case": "info_gatherer",
+    "company": "AndaTech Soluções Industriais",
+    "headline": "Brazil partnership / white-label inquiry · public + private sector ask",
+    "recommended_treatment": "Send public collateral, route to international channel review, deprioritize rep time"
+  },
+  {
+    "id": "lock-steel-works",
+    "case": "abusive_call",
+    "company": "Lock Steel Works",
+    "headline": "PC-VLV failures on 2-shift line · $4k/hr downtime · threatening to leave",
+    "recommended_treatment": "De-escalation acknowledgment, route to Quality + human Sales Rep, log churn risk"
+  }
+]

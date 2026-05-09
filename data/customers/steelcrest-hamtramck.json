@@ -1,0 +1,73 @@
+{
+  "customer_id": "steelcrest-hamtramck",
+  "name": "Sarah Nguyen",
+  "role": "Facility Manager",
+  "tenure_months": 14,
+  "promoted_from": "Senior Manufacturing Engineer (Line 4)",
+  "company": {
+    "name": "Steelcrest Driveline",
+    "industry": "automotive driveline components",
+    "tier": "Tier 2 supplier",
+    "size": "mid_market",
+    "headquarters": "Hamtramck, MI",
+    "facilities": ["Hamtramck (MI, primary, Line 1-4)", "Río Salto (Mexico, secondary)"],
+    "employees_range": "200-500",
+    "fiscal_year_end": "September",
+    "fiscal_q2_close": "2026-06-30",
+    "recent_capex_signals": ["Q3 modernization envelope finalizing", "Line 4 capacity bottleneck flagged"]
+  },
+  "internal_context": {
+    "champion": {
+      "name": "Diane",
+      "role": "VP, Operations",
+      "tenure_days_at_call": 47,
+      "behavior": "champion-tagged Hamtramck modernization as 1 of 3 quick-win projects to show the board"
+    },
+    "named_skeptic": {
+      "name": "Marcus",
+      "role": "Finance",
+      "blocker_pattern": "burned by tooling deals where savings were 'in the noise' for 18 months",
+      "decision_anchor": "payback under 14 months",
+      "next_window": "EOD Monday meeting (firm)"
+    },
+    "operational_pull": {
+      "name": "Brent",
+      "role": "Line 4 lead",
+      "feedback": "asked for high-vis powder coat (Safety Magenta) — operator visibility on 12hr shifts",
+      "trust_signal": "Sarah won't fight him on the spec"
+    }
+  },
+  "external_context": {
+    "competitive_threat": "Brassmore (mentioned by Lock Steel customer in the LH inbox; not yet competing here directly)",
+    "industry_dynamic": "automotive Tier 2 suppliers tightening Q2 capex on inflation pressure",
+    "peer_signal": "LinkedIn group conversation about MTBF in high-moisture environments — Sarah is reading"
+  },
+  "register": {
+    "tone": "pragmatic-skeptical, plain-Midwest professional, occasional warmth",
+    "code_switch": "occasional GenZ markers ('literally', 'honestly', 'I dunno') in informal turns; tightens up on commercial topics",
+    "hedge_words": ["I think we'd", "realistically", "kind of", "honestly", "fair point"],
+    "directness_score": 7,
+    "talk_ratio_target": "55% customer / 45% rep (let Sarah lead on operational specifics)"
+  },
+  "journey_state": {
+    "level_at_call_start": 4,
+    "level_after_call_target": 7,
+    "stage": "discovery_complete · RFQ_outbound",
+    "blocking_factors": [
+      "payback model under 14mo for Marcus",
+      "Plainfield switching-cost trauma (prior platform ripped out after 14 months)",
+      "IIoT/CF timing vague — 'eventually'"
+    ],
+    "accelerators": [
+      "Diane's quick-win champion-window",
+      "Q2 close pressure (June 30 capex cliff)",
+      "Brent's operational pull on Line 4 (high-vis spec already aligned)",
+      "MTBF white paper request — defensive ammo for Marcus, peer-validated"
+    ]
+  },
+  "prior_touches_summary": {
+    "plant_tour": "2026-04-30 — LH reps walked Hamtramck floor with Brent and Sarah; tour reaction positive",
+    "discovery_call": "2026-05-07 — 30-min call, this transcript",
+    "rfq_inbound": "2026-05-08 09:14 — 5-question RFQ landed (lead times, customization, IIoT integration, volume break, RMA address)"
+  }
+}

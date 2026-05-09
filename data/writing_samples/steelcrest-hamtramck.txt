@@ -1,0 +1,45 @@
+## LinkedIn post — March 14, 2026
+
+So I've been a Facility Manager for 14 months and I'm still surprised by something every week.
+
+Today's surprise: how much of the job is translation. Translating Brent's "the magenta thing matters" into a $135-per-unit upcharge approval. Translating Marcus from finance's "what's the payback" into a story about line uptime that doesn't sound like marketing fluff. Translating my new VP's "show me a quick win" into something that actually moves a P&L number, not just a press release.
+
+I came up through engineering. I thought the hard part of running a plant was the equipment. It is not. The hard part is the dozen people who all have a different idea of what "ready" means, and getting them all on the same page before the capex window closes.
+
+Honestly the biggest skill I've developed isn't technical. It's the skill of asking the same question three different ways depending on who I'm asking. Brent wants to know if his guys can see the tool on the rack. Marcus wants to know when the math stops being negative. Diane wants to know if she can put it on a slide for the board.
+
+If you're moving from senior tech to manager and you're staring down a Q2 close — pick up the phone before you write the spec doc. The spec is easy. Knowing which three people will actually decide is the work.
+
+(Also: yes, the powder coat color does matter. Don't @ me.)
+
+— Sarah
+
+---
+
+## Internal Slack thread excerpt — May 6, 2026
+
+**Sarah:** brent the LH folks are coming Friday for the tour, are we good with the line 4 walk-through?
+
+**Brent:** yeah we're good. just don't let them park me at the back of the press, last vendor stuck me there for 40 min
+
+**Sarah:** lol noted. also — the high-vis powder coat thing. you really need it or are we negotiating
+
+**Brent:** real ask. orange blends with the rust coat. magenta i can see from across the floor
+
+**Sarah:** ok pitching that to marcus as a safety line item not an aesthetics one. wish me luck
+
+**Brent:** lmao good luck. tell him brent said so
+
+**Sarah:** that will not help and you know it
+
+---
+
+## Email to Diane (VP Ops) — May 6, 2026
+
+Diane,
+
+Quick heads-up before Friday — LH Widget on the floor, Brent leading the tour, I'll do the spec follow-up Monday. They're solid on the BlueShoulder line for what we need on Line 4, but I want to push them on the IIoT roadmap before we lock in. Plainfield burned us on a platform that turned into three line items by year two and I'm not doing that again.
+
+If they answer the bundle question cleanly I think we have a candidate. If they don't, we keep the Brassmore conversation warm.
+
+— Sarah
