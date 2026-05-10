@@ -8,7 +8,7 @@ set -euo pipefail
 PROJECT_DIR=/root/salesage
 API_DIR=$PROJECT_DIR/api
 WEB_DIR=$PROJECT_DIR/web
-PUBLIC_IP="${PUBLIC_IP:-45.76.247.60}"
+PUBLIC_IP="${PUBLIC_IP:?set PUBLIC_IP=<your-vultr-ip> before running}"
 
 cd "$PROJECT_DIR"
 

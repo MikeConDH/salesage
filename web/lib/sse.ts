@@ -39,7 +39,7 @@ export function useClawStream(customerId: string, apiBase = "http://localhost:80
         while (true) {
           const { value, done } = await reader.read();
           if (done) break;
-          buffer += decoder.decode(value, { stream: true });
+          buffer += decoder.decode(value, { stream: true }).replace(/\r\n/g, "\n");
 
           // Parse SSE: events separated by \n\n; lines begin with `event:` or `data:`.
           let idx;

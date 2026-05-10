@@ -6,7 +6,7 @@ set -euo pipefail
 
 PROJECT_DIR=/root/salesage
 WEB_DIR=$PROJECT_DIR/web
-PUBLIC_IP="${PUBLIC_IP:-45.76.247.60}"
+PUBLIC_IP="${PUBLIC_IP:?set PUBLIC_IP=<your-vultr-ip> before running}"
 
 echo "=== [1/4] Installing nginx ==="
 export DEBIAN_FRONTEND=noninteractive

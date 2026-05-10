@@ -61,10 +61,12 @@ Closeness meter ticks live as each agent's result lands. Every score cites a spe
 cp .env.example .env   # fill in TAVILY_API_KEY, OPENAI_API_KEY, QDRANT_URL, QDRANT_API_KEY
 
 # Backend
-cd api && uv sync && uv run uvicorn app.main:app --reload --port 8000
+cd api && uv sync
+uv run python scripts/seed_qdrant.py        # one-time: embeds past_wins into Qdrant
+uv run uvicorn app.main:app --reload --port 8000
 
 # Frontend (separate terminal)
-cd web && npm install && npm run dev
+cd ../web && npm install && npm run dev
 ```
 
 Open http://localhost:3000 → click into Steelcrest Hamtramck → hit the green button.
@@ -75,8 +77,9 @@ Open http://localhost:3000 → click into Steelcrest Hamtramck → hit the green
 # from your laptop, with PROJECT_DIR rsynced to root@<ip>:/root/salesage
 ssh root@<ip>
 cd /root/salesage
-PUBLIC_IP=<ip> bash deploy/server-setup.sh   # API + web + systemd
-PUBLIC_IP=<ip> bash deploy/nginx-setup.sh    # nginx :80 fronts both
+export PUBLIC_IP=<your-vultr-ip>
+bash deploy/server-setup.sh   # API + web + systemd
+bash deploy/nginx-setup.sh    # nginx :80 fronts both
 ```
 
 ## Repo layout
